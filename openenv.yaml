@@ -1,0 +1,12 @@
+name: devops_env
+description: AI DevOps troubleshooting environment
+
+tasks:
+  - name: restart_service
+    difficulty: easy
+
+  - name: fix_port_conflict
+    difficulty: medium
+
+  - name: fix_multi_system
+    difficulty: hard
